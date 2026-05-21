@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+}
+
+
+#hero {
+    color: #f7aef8;
+    background-image: url("giphy1.webp");
+    background-size: cover;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+
+}
+
+
+
+
+.space {
+    text-align: center;
+    font-size: 35px;
+
+    
+}
+
+.apply {
+
+    border: 0px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 3px;
+    font-weight: bold;
+    color: #f7aef8;
+    margin-bottom: 50px;
+}
+
+.cta {
+    /* for underline
+    text-decoration:underline;
+    */
+
+    border-bottom: 6px solid white;
+}
+
+#spaceX {
+    width: 300px;
+    height: 150px;
+    display: block;
+    margin: auto;
+
+}
+
+.hf {
+    color: #f7aef8;
+
+}
+
+h1 { /* text to have shadow 3rd value is for blur */
+    text-shadow: -10px 10px 10px black;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
